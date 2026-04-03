@@ -1,0 +1,74 @@
+---
+title: "The impact of sodium-glucose cotransporter 2 inhibitors on cardiovascular outcomes in non-diabetic populations"
+doc-type: thesis
+author:
+  - name: "Author name"
+enrolling-area: "School name"
+orcid: "0000-0000-0000-0000"
+degree: "Degree title"
+date: 2024-10-20
+human-ethics-approval: "Approval number"
+path-to-abstract: "abstract.typ"
+bibliography: references.bib
+citation-style: ieee
+used-ai:
+  - ["Claude", "Used to refine the research methods and discussion sections for academic clarity."]
+format:
+  curtin-report-typst: default
+---
+
+# Introduction
+
+Heart failure represents a major burden on global health systems. For decades, pharmacological interventions targeted the neurohormonal pathways, primarily through beta-blockers and renin-angiotensin-aldosterone system inhibitors. The emergence of SGLT2 inhibitors changed this approach. Originally developed to treat hyperglycemia by promoting glycosuria, these drugs demonstrated unexpected cardiovascular benefits in early safety trials.
+
+McMurray et al. [-@mcmurray2019dapagliflozin] demonstrated that dapagliflozin reduced the risk of worsening heart failure or death from cardiovascular causes in patients with reduced ejection fraction. It is notable that the effect was similar in those without diabetes. This observation raises questions about the underlying mechanisms of benefit, which appear to extend beyond glucose management.
+
+# Research methods
+
+This study employed a systematic review and meta-analysis of phase 3 clinical trials. Data were extracted from published reports of major cardiovascular outcome trials, including DAPA-HF [@mcmurray2019dapagliflozin] and EMPEROR-Reduced [@packer2020cardiovascular].
+
+## Selection criteria
+
+Studies were included if they met the following criteria:
+
+- Randomized, double-blind, placebo-controlled design.
+- Minimum follow-up of 12 months.
+- Reported outcomes stratified by diabetes status at baseline.
+
+## Statistical analysis
+
+The primary endpoint was a composite of cardiovascular death or hospitalization for heart failure. Hazard ratios (HR) and 95% confidence intervals (CI) were calculated using a random-effects model. Heterogeneity was assessed using the I² statistic.
+
+# Results
+
+The analysis included data from 8,474 patients across two major trials. In the combined cohort, roughly 55% of patients did not have type 2 diabetes—a detail that proved pivotal for broadening the therapeutic indication.
+
+## Primary outcomes
+
+SGLT2 inhibitors reduced the risk of the primary composite endpoint from 21.2% to 16.3%—an absolute reduction of 4.9 percentage points. Among patients without diabetes, the risk reduction remained consistent (HR 0.73; 95% CI 0.63-0.85). There was no interaction between diabetes status and the treatment effect (p-interaction = 0.78).
+
+## Secondary outcomes
+
+Hospitalization for heart failure was reduced by 30% in the non-diabetic subgroup. Cardiovascular mortality showed a consistent trend toward reduction, with a hazard ratio of 0.82 (95% CI 0.70-0.96) across the entire population.
+
+# Discussion
+
+The data show that SGLT2 inhibitors provide cardiovascular protection in patients with heart failure regardless of their metabolic profile. This suggests that the mechanism of action involves pathways such as improved myocardial energetics, reduced inflammation, or modulation of ion exchange in the cardiomyocyte rather than glucose reduction alone.
+
+Packer et al. [@packer2020cardiovascular] confirmed these findings with empagliflozin, where the risk of cardiovascular death or hospitalization was reduced by 25%. These consistent data align with a class effect for SGLT2 inhibitors in heart failure with reduced ejection fraction.
+
+## Clinical implications
+
+For clinicians, these results mean that SGLT2 inhibitors should be considered for all patients meeting the trial criteria. The absolute risk reduction suggests an NNT of 21 over 18 months to prevent one hospitalization or death.
+
+# Summary
+
+Evidence from large-scale randomized trials demonstrates that SGLT2 inhibitors improve outcomes in patients with heart failure. The benefit is independent of baseline glycemic status, supporting a change in the treatment for cardiovascular disease.
+
+# References {.unnumbered}
+
+# Appendix
+This is a test appendix.
+
+## Data verification
+Confirms numbering consistency.

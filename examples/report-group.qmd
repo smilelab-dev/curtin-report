@@ -1,0 +1,83 @@
+---
+title: "Project title"
+subtitle: "Experiment number"
+doc-type: report
+report-label: "Lab report"
+unit-code: "UNIT1000"
+unit-name: "Unit name"
+instructor: "Instructor name"
+include-declaration: true
+author:
+  - name: "Author one"
+    metadata:
+      student-id: "12345678"
+      role: "Lead researcher"
+      contribution-pc: "50%"
+  - name: "Author two"
+    metadata:
+      student-id: "87654321"
+      role: "Data analyst"
+      contribution-pc: "50%"
+date: 2025-04-15
+bibliography: references.bib
+citation-style: ieee
+used-ai:
+  - ["Claude", "Assisted in generating the technical lab report structure and title page layout."]
+format:
+  curtin-report-typst: default
+---
+
+# Introduction
+
+This lab report details the experimental investigation of sucrose inversion within a catalytic reactor environment. Sucrose inversion—the hydrolysis of sucrose into glucose and fructose—is a fundamental reaction in chemical engineering, serving as a primary model for understanding reaction kinetics and reactor design.
+
+# Experimental methodology
+
+The experiment utilized a fixed-bed catalytic reactor. A solution of sucrose was passed through the reactor at varying flow rates and temperatures to determine the impact on conversion efficiency.
+
+## Materials
+
+The following materials and equipment were employed:
+- Sucrose solution (10% concentration).
+- Heterogeneous acid catalyst beads.
+- Catalytic reactor assembly with thermal control.
+- Polarimeter for concentration analysis.
+
+## Procedure
+
+The reactor was first brought to a stable operating temperature. The sucrose solution was then introduced at a constant volumetric flow rate. Samples were collected from the reactor effluent at five-minute intervals until steady-state operation was verified. Concentration changes were measured via optical rotation using the polarimeter.
+
+# Data analysis and results
+
+The data show a clear temperature dependence on the reaction rate constant. McMurray et al. [-@mcmurray2019dapagliflozin] have previously noted in unrelated biological systems that transport phenomena often dictate observed rate laws, a principle that applies to the mass transfer limitations observed in this catalytic bed.
+
+## Rate constant determination
+
+The reaction follows first-order kinetics with respect to sucrose. The rate constant was calculated across three temperatures (40°C, 50°C, and 60°C).
+
+## Conversion efficiency
+
+Maximum conversion of 85% was achieved at 60°C with the lowest flow rate. This aligns with standard residence time distribution theories where increased contact time between the reactant and the catalyst surface facilitates higher yield.
+
+# Discussion
+
+The experimental results demonstrate that the catalytic reactor effectively facilitates sucrose inversion. The absolute increase in conversion from 65% to 85% when increasing temperature highlights the activation energy requirements of the system.
+
+## Error analysis
+
+Discrepancies in the mass balance (approximately 5%) may be attributed to slight fluctuations in the reactor temperature control and potential channeling within the catalyst bed.
+
+# Conclusion
+
+The experiment successfully characterized the kinetics of sucrose inversion using a catalytic reactor. The data confirm that temperature and residence time are the primary variables controlling performance in this specific unit operation.
+
+# References {.unnumbered}
+
+# Appendix one
+This appendix contains raw data logs from the polarimeter measurements.
+
+## Calibration data
+Initial optical rotation of the 10% sucrose solution was measured as +66.5 degrees.
+
+# Appendix two
+This appendix contains raw data logs from the polarimeter measurements.

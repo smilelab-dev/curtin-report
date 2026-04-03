@@ -1,0 +1,24 @@
+# Quarto
+.quarto/
+_freeze/
+*_files/
+*_cache/
+
+# Rendered outputs
+*.pdf
+*.typ
+*.log
+
+# Debug and temporary files
+metadata-debug.json
+.DS_Store
+Thumbs.db
+
+# Project specific
+.Rproj.user/
+.ipynb_checkpoints/
+
+/.quarto/
+**/*.quarto_ipynb
+
+/.luarc.json

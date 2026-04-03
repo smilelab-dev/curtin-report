@@ -1,0 +1,55 @@
+---
+title: "Assignment: Clinical pharmacology of sodium-glucose cotransporter 2 inhibitors"
+doc-type: assignment
+author:
+  - name: "Author name"
+    metadata:
+      student-id: "12345678"
+date: 2024-12-01
+unit-code: "UNIT1000"
+unit-name: "Unit name"
+bibliography: references.bib
+citation-style: ieee
+used-ai:
+  - ["ChatGPT", "Used to outline the pharmacological mechanisms section."]
+format:
+  curtin-report-typst: default
+---
+
+# Introduction
+
+Sodium-glucose cotransporter 2 (SGLT2) inhibitors have transitioned from glucose-lowering agents for type 2 diabetes to foundational therapies for heart failure. This assignment examines the pharmacological mechanisms and clinical trial evidence supporting their use in cardiovascular medicine.
+
+# Pharmacological mechanisms
+
+SGLT2 inhibitors act on the proximal convoluted tubule of the kidney to prevent glucose reabsorption. While this process promotes glycosuria, the cardiovascular benefits appear independent of glycemic control.
+
+## Hemodynamic effects
+
+The drugs promote osmotic diuresis and natriuresis. Unlike traditional loop diuretics, SGLT2 inhibitors appear to reduce interstitial fluid volume more than intravascular volume. This distinction might explain the reduction in pulmonary congestion without a significant decrease in cardiac output.
+
+## Cellular pathways
+
+Evidence suggests that SGLT2 inhibitors modulate myocardial energetics. By shifting cardiac metabolism toward the oxidation of ketone bodies, these agents may improve the efficiency of adenosine triphosphate (ATP) production in the failing heart. Additional data hint at the inhibition of the sodium-hydrogen exchanger in cardiomyocytes, which could reduce intracellular sodium and calcium levels.
+
+# Clinical evidence
+
+Two major randomized controlled trials established the efficacy of these agents in patients with heart failure and reduced ejection fraction (HFrEF).
+
+## DAPA-HF trial
+
+McMurray et al. [-@mcmurray2019dapagliflozin] randomized 4,744 patients to receive either 10 mg of dapagliflozin once daily or a placebo. Dapagliflozin reduced the risk of the primary composite endpoint—cardiovascular death or worsening heart failure—from 21.2% to 16.3% (HR 0.74; 95% CI 0.65-0.85). Among patients without type 2 diabetes, the risk reduction was 27% (HR 0.73; 95% CI 0.63-0.85).
+
+## EMPEROR-Reduced trial
+
+Packer et al. [-@packer2020cardiovascular] confirmed these findings using empagliflozin. In a cohort of 3,730 patients, the primary composite endpoint fell by 25% (HR 0.75; 95% CI 0.65-0.86). The consistency across these trials establishes a class effect for SGLT2 inhibitors in HFrEF management.
+
+# Practical considerations
+
+For the clinician, the absolute risk reduction in DAPA-HF translates to a number needed to treat (NNT) of 21 over 18 months to prevent one primary event. Initiating therapy requires monitoring for a transient decrease in the estimated glomerular filtration rate (eGFR). This "creatinine dip" reflects a restoration of tubuloglomerular feedback rather than acute kidney injury and is associated with long-term renal protection.
+
+# Summary
+
+Evidence from large-scale randomized trials demonstrates that SGLT2 inhibitors improve cardiovascular outcomes. The benefit is independent of baseline glycemic status, supporting their use as a primary therapy for heart failure.
+
+# References {.unnumbered}

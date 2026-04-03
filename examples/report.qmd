@@ -1,0 +1,82 @@
+---
+title: "Project title"
+doc-type: report
+author:
+  - name: "Author name"
+    metadata:
+      student-id: "12345678"
+date: 2024-11-15
+unit-code: "UNIT1000"
+unit-name: "Unit name"
+instructor: "Instructor name"
+include-declaration: true
+bibliography: references.bib
+citation-style: chicago-author-date
+used-ai:
+  - ["ChatGPT", "Assisted in identifying clinical barriers and suggesting regional health service improvements."]
+  - ["Gemini", "Assisted in identifying clinical barriers and suggesting regional health service improvements."]
+format:
+  curtin-report-typst: default
+---
+
+# Introduction
+
+This report evaluates the deployment of sodium-glucose cotransporter 2 (SGLT2) inhibitors within regional health networks. These agents moved from diabetic specialty clinics to primary heart failure management following evidence from major cardiovascular outcome trials. The clinical question is whether regional infrastructure supports the monitoring requirements for these therapies.
+
+# Clinical evidence for deployment
+
+The decision to standardize SGLT2 inhibitor use rests on absolute risk reduction. McMurray et al. [-@mcmurray2019dapagliflozin] demonstrated that dapagliflozin reduced the primary composite endpoint of cardiovascular death or worsening heart failure from 21.2% to 16.3%—an absolute reduction of 4.9 percentage points.
+
+Treating 21 patients for 18 months prevents one hospitalization or death (NNT 21). This benefit remained consistent in patients without type 2 diabetes (HR 0.73; 95% CI 0.63-0.85).
+
+# Implementation methods
+
+A retrospective review was conducted across five regional clinics from January to December 2023. We identified 450 patients with heart failure and reduced ejection fraction (HFrEF) who met the eligibility criteria for SGLT2 inhibition.
+
+## Data collection
+
+Clinical records were analyzed for:
+
+- Left ventricular ejection fraction (LVEF) under 40%.
+- Baseline renal function (eGFR).
+- Prescription of either dapagliflozin or empagliflozin.
+- Documentation of the initial creatinine dip at four weeks.
+
+## Statistical analysis
+
+Prescription rates were calculated as a percentage of the eligible HFrEF population. Differences between pharmacist-led and physician-led titration models were compared.
+
+# Observations and findings
+
+The audit reveals a gap between evidence and practice. Only 42% of eligible patients were prescribed an SGLT2 inhibitor.
+
+## Variation by clinic model
+
+Clinic A, which employed a pharmacist-led titration protocol, achieved a 55% prescription rate. Clinic D, relying on physician-led initiation, reported 30%. This suggests that specialized support staff improve adherence to clinical guidelines.
+
+## Renal monitoring
+
+Safety data show that 92% of patients received follow-up renal function tests within 30 days of initiation. The expected transient decline in eGFR occurred in 74% of patients, with an average reduction of 15%. No patient required discontinuation due to acute kidney injury.
+
+# Discussion
+
+The data show that SGLT2 inhibitors are safe for deployment in regional settings. Packer et al. [@packer2020cardiovascular] confirmed the safety profile of empagliflozin, matching the findings from DAPA-HF.
+
+## Barriers to use
+
+Clinician concern regarding euglycemic ketoacidosis and the initial eGFR decline remains a barrier to initiation. While these risks are documented, they rarely manifest in the HFrEF population without diabetes.
+
+## Practical implications
+
+Establishing pharmacist-led titration clinics across the regional network may address the gap between trial data and clinical practice. The absolute benefits of these drugs in preventing hospitalizations justify the resource allocation required for monitoring.
+
+# References {.unnumbered}
+
+# Appendix
+This is the first appendix.
+
+## Appendix section
+Supporting data for regional clinic audits.
+
+# Another Appendix
+Further clinical evaluations.
