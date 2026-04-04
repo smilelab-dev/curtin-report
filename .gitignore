@@ -7,6 +7,7 @@ _freeze/
 # Rendered outputs
 *.pdf
 *.typ
+!_extensions/**/*.typ
 *.log
 
 # Debug and temporary files
